@@ -11,4 +11,4 @@ Helping smqll businesses grow online with beautiful and professsional websites.
 Contact us for more information and website projects
 
 Comtact us for more information and website projects
-instagranne is yassine.digitalstudio
+instagramme is yassine.digitalstudio
