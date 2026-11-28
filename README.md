@@ -7,11 +7,8 @@ Our Services
 . Landing Pages
 . Responsive Design 
 Technologies
-.HTML
-.CSS
-.JavaScript
-Our Goal
 Helping smqll businesses grow online with beautiful and professsional websites.
 Contact us for more information and website projects
 
-Comtact us for 
+Comtact us for more information and website projects
+instagranne is yassine.digitalstudio
